@@ -1,0 +1,21 @@
+.container{
+    background-color: rgb(128, 3, 61);
+    display:grid;
+    padding: 10%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+}
+
+.container article{
+    display:flex;
+    border:1px solid #a3b805fa;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    width: 80%;
+    background-color: rgb(255, 198, 128);
+    justify-content: space-between;
+    border-radius: 5px;
+    
+}
